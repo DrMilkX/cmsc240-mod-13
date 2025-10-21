@@ -1,0 +1,51 @@
+== Scrooge ==
+Scrooge has:
+ - Cane
+ - Top Hat
+ - Car
+ - Airplane
+ - Treasure Chest
+ - Deus Ex Calibur
+ - McDuck Enterprises
+ - McDuck Mansion
+ - (Money Pool)
+Scrooge is going on an adventure!
+
+== Launchpad ==
+Launchpad has:
+ - (Airplane)
+ - (Car)
+Launchpad is going on an adventure!
+
+== Donald ==
+Donald has:
+ - McDuck Enterprises
+ - Cane
+ - Top Hat
+ - McDuck Mansion
+ - Treasure Chest
+ - Deus Ex Calibur
+Donald is going on an adventure!
+
+== Huey ==
+Huey has:
+ - (Treasure Chest)
+ - (Deus Ex Calibur)
+ - (Red Hat)
+Huey is going on an adventure!
+
+== Dewey ==
+Dewey has:
+ - (Top Hat)
+ - (McDuck Enterprises)
+ - (Blue Hat)
+Dewey stayed home...
+
+== Louie ==
+Louie has:
+ - (Cane)
+ - (McDuck Mansion)
+ - (Green Hat)
+Louie stayed home...
+
+All inheritances confirmed and authenticated!
